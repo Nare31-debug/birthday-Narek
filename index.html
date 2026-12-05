@@ -4,7 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Narek — 30th Birthday</title>
+<title>Narek — 30th Birthday Celebration</title>
 
 <style>
 * {
@@ -111,9 +111,17 @@ h1 {
 
 .detail-value {
   font-size: 19px;
+  line-height: 1.6;
 }
 
-/* COUNTDOWN */
+.detail:last-child {
+  min-width: 220px;
+}
+
+.detail:last-child .detail-value {
+  font-size: 16px;
+  color: #8e744c;
+}
 
 .countdown-section {
   margin: 40px auto 35px;
@@ -145,7 +153,6 @@ h1 {
   display: block;
   font-size: 34px;
   color: #8e744c;
-  font-weight: normal;
   font-variant-numeric: tabular-nums;
 }
 
@@ -187,24 +194,53 @@ h1 {
 }
 
 @media (max-width: 520px) {
-  body { padding: 12px 7px; }
-  .invitation { padding: 12px; }
-  .inner { padding: 25px 15px 32px; }
-  .photo { height: 230px; }
-  .details { gap: 25px; }
-  h1 { letter-spacing: 5px; }
-  .countdown { gap: 8px; }
+  body {
+    padding: 12px 7px;
+  }
+
+  .invitation {
+    padding: 12px;
+  }
+
+  .inner {
+    padding: 25px 15px 32px;
+  }
+
+  .photo {
+    height: 230px;
+  }
+
+  .details {
+    gap: 25px;
+  }
+
+  h1 {
+    letter-spacing: 5px;
+  }
+
+  .countdown {
+    gap: 8px;
+  }
+
   .countdown-item {
     min-width: 68px;
     padding: 13px 7px;
   }
-  .countdown-number { font-size: 25px; }
-  .countdown-label { font-size: 8px; letter-spacing: 1px; }
+
+  .countdown-number {
+    font-size: 25px;
+  }
+
+  .countdown-label {
+    font-size: 8px;
+    letter-spacing: 1px;
+  }
 }
 </style>
 </head>
 
 <body>
+
 <main class="invitation">
 <div class="inner">
 
@@ -216,7 +252,9 @@ h1 {
     alt="Birthday celebration"
   >
 
-  <p class="celebration">You are warmly invited to celebrate</p>
+  <p class="celebration">
+    You are warmly invited to celebrate
+  </p>
 
   <h1>NAREK</h1>
   <p class="age">30 YEARS</p>
@@ -232,9 +270,10 @@ h1 {
   <div class="divider"></div>
 
   <section class="details">
+
     <div class="detail">
       <p class="detail-label">Date</p>
-      <p class="detail-value">07 December</p>
+      <p class="detail-value">07 December 2026</p>
     </div>
 
     <div class="detail">
@@ -243,17 +282,22 @@ h1 {
     </div>
 
     <div class="detail">
-      <p class="detail-label">Location</p>
-      <p class="detail-value">To be announced</p>
+      <p class="detail-label">Venue</p>
+      <p class="detail-value">A Forest Banya Celebration</p>
     </div>
+
   </section>
 
   <div class="divider"></div>
 
   <section class="countdown-section">
-    <p class="countdown-title">The celebration begins in</p>
+
+    <p class="countdown-title">
+      The celebration begins in
+    </p>
 
     <div class="countdown" id="countdown">
+
       <div class="countdown-item">
         <span class="countdown-number" id="days">00</span>
         <span class="countdown-label">Days</span>
@@ -273,9 +317,11 @@ h1 {
         <span class="countdown-number" id="seconds">00</span>
         <span class="countdown-label">Seconds</span>
       </div>
+
     </div>
 
     <p class="countdown-message" id="countdown-message"></p>
+
   </section>
 
   <img
@@ -291,7 +337,9 @@ h1 {
     TO CELEBRATING WITH YOU
   </p>
 
-  <p class="footer">A DAY TO REMEMBER · 2026</p>
+  <p class="footer">
+    A DAY TO REMEMBER · 2026
+  </p>
 
 </div>
 </main>
@@ -321,10 +369,17 @@ function updateCountdown() {
     (difference % (1000 * 60)) / 1000
   );
 
-  document.getElementById("days").textContent = String(days).padStart(2, "0");
-  document.getElementById("hours").textContent = String(hours).padStart(2, "0");
-  document.getElementById("minutes").textContent = String(minutes).padStart(2, "0");
-  document.getElementById("seconds").textContent = String(seconds).padStart(2, "0");
+  document.getElementById("days").textContent =
+    String(days).padStart(2, "0");
+
+  document.getElementById("hours").textContent =
+    String(hours).padStart(2, "0");
+
+  document.getElementById("minutes").textContent =
+    String(minutes).padStart(2, "0");
+
+  document.getElementById("seconds").textContent =
+    String(seconds).padStart(2, "0");
 }
 
 updateCountdown();
