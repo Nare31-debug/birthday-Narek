@@ -2,229 +2,233 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Narek | 30th Birthday Invitation</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Narek | 30th Birthday Celebration</title>
 
-<style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
 
-body {
-    min-height: 100vh;
-    background: #e8e2d8;
-    font-family: Arial, sans-serif;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    padding: 30px 15px;
-}
+    body {
+      min-height: 100vh;
+      padding: 45px 18px;
+      background: #e9e3d9;
+      color: #39332d;
+      font-family: "Georgia", "Times New Roman", serif;
+    }
 
-.invitation {
-    width: 100%;
-    max-width: 700px;
-    background: #fcfaf5;
-    border: 1px solid #c5aa79;
-    outline: 1px solid #c5aa79;
-    outline-offset: -10px;
-    padding: 45px;
-    text-align: center;
-    box-shadow: 0 20px 60px #00000020;
-}
-
-.eyebrow {
-    color: #a68b5b;
-    letter-spacing: 5px;
-    font-size: 11px;
-    margin: 15px 0 30px;
-}
-
-.hero-image {
-    width: 100%;
-    height: 330px;
-    object-fit: cover;
-    display: block;
-}
-
-h1 {
-    font-family: Georgia, serif;
-    font-weight: 400;
-    font-size: clamp(55px, 12vw, 95px);
-    letter-spacing: 7px;
-    color: #29251f;
-    margin-top: 30px;
-}
-
-.age {
-    font-family: Georgia, serif;
-    color: #a68b5b;
-    font-size: 24px;
-    letter-spacing: 9px;
-    margin-top: 10px;
-}
-
-.gold-line {
-    width: 65px;
-    height: 1px;
-    background: #b89a65;
-    margin: 28px auto;
-}
-
-.message {
-    font-family: Georgia, serif;
-    font-size: 19px;
-    line-height: 1.8;
-    color: #777064;
-}
-
-.details {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 35px;
-    margin: 40px 0;
-}
-
-.detail-label {
-    display: block;
-    font-size: 10px;
-    color: #a68b5b;
-    letter-spacing: 3px;
-    margin-bottom: 12px;
-}
-
-.detail-value {
-    font-family: Georgia, serif;
-    font-size: 21px;
-    color: #29251f;
-}
-
-.separator {
-    width: 1px;
-    height: 55px;
-    background: #c5aa79;
-}
-
-.location {
-    margin-top: 35px;
-}
-
-.location h3 {
-    font-size: 10px;
-    color: #a68b5b;
-    letter-spacing: 4px;
-    font-weight: normal;
-    margin-bottom: 15px;
-}
-
-.location p {
-    font-family: Georgia, serif;
-    font-size: 19px;
-    color: #514a40;
-}
-
-.second-image {
-    width: 100%;
-    height: 200px;
-    object-fit: cover;
-    display: block;
-    margin-top: 40px;
-}
-
-.footer {
-    color: #a68b5b;
-    font-size: 10px;
-    letter-spacing: 3px;
-    margin: 35px 0 15px;
-}
-
-@media(max-width: 500px) {
     .invitation {
-        padding: 30px 22px;
+      width: 100%;
+      max-width: 760px;
+      margin: auto;
+      padding: 24px;
+      background: #faf8f3;
+      border: 1px solid #d5c5a5;
+      box-shadow: 0 18px 55px rgba(55, 43, 30, 0.13);
+    }
+
+    .inner {
+      border: 1px solid #d5c5a5;
+      padding: 34px 30px 42px;
+      text-align: center;
+    }
+
+    .eyebrow {
+      font-family: Arial, sans-serif;
+      font-size: 10px;
+      letter-spacing: 5px;
+      color: #9c8052;
+      text-transform: uppercase;
+      margin-bottom: 25px;
     }
 
     .hero-image {
-        height: 230px;
+      width: 100%;
+      height: 330px;
+      object-fit: cover;
+      display: block;
+      margin-bottom: 34px;
     }
 
-    .second-image {
-        height: 140px;
+    .celebration {
+      font-size: 13px;
+      letter-spacing: 4px;
+      color: #9c8052;
+      text-transform: uppercase;
+      margin-bottom: 12px;
     }
 
-    .details {
-        gap: 18px;
+    h1 {
+      font-size: clamp(42px, 9vw, 76px);
+      font-weight: normal;
+      letter-spacing: 8px;
+      color: #39332d;
+      margin-bottom: 5px;
     }
 
-    .detail-value {
-        font-size: 16px;
+    .age {
+      font-size: 19px;
+      letter-spacing: 8px;
+      color: #a58a5b;
+      margin-bottom: 30px;
+    }
+
+    .divider {
+      width: 65px;
+      height: 1px;
+      background: #c4a878;
+      margin: 25px auto;
     }
 
     .message {
-        font-size: 16px;
+      max-width: 470px;
+      margin: auto;
+      font-size: 17px;
+      line-height: 1.9;
+      color: #71685e;
     }
-}
-</style>
+
+    .details {
+      display: flex;
+      justify-content: center;
+      gap: 35px;
+      margin: 36px auto;
+      flex-wrap: wrap;
+    }
+
+    .detail {
+      min-width: 125px;
+    }
+
+    .detail-label {
+      font-family: Arial, sans-serif;
+      font-size: 10px;
+      letter-spacing: 3px;
+      color: #a58a5b;
+      margin-bottom: 10px;
+      text-transform: uppercase;
+    }
+
+    .detail-value {
+      font-size: 19px;
+      color: #39332d;
+    }
+
+    .second-image {
+      width: 100%;
+      max-height: 280px;
+      object-fit: cover;
+      display: block;
+      margin: 30px 0;
+    }
+
+    .closing {
+      font-size: 13px;
+      letter-spacing: 3px;
+      line-height: 2;
+      color: #9c8052;
+      text-transform: uppercase;
+      margin-top: 30px;
+    }
+
+    .footer {
+      font-family: Arial, sans-serif;
+      font-size: 9px;
+      letter-spacing: 3px;
+      color: #a79b89;
+      margin-top: 35px;
+    }
+
+    @media (max-width: 520px) {
+      body {
+        padding: 15px 8px;
+      }
+
+      .invitation {
+        padding: 12px;
+      }
+
+      .inner {
+        padding: 25px 15px 32px;
+      }
+
+      .hero-image {
+        height: 230px;
+      }
+
+      .details {
+        gap: 25px;
+      }
+
+      .detail-value {
+        font-size: 17px;
+      }
+
+      h1 {
+        letter-spacing: 5px;
+      }
+    }
+  </style>
 </head>
 
 <body>
+  <main class="invitation">
+    <div class="inner">
 
-<div class="invitation">
+      <p class="eyebrow">A Special Celebration</p>
 
-    <div class="eyebrow">
-        YOU ARE CORDIALLY INVITED
-    </div>
+      <img
+        class="hero-image"
+        src="https://i.etsystatic.com/54612223/r/il/0bcea6/7339623280/il_1588xN.7339623280_q27b.jpg"
+        alt="Elegant birthday celebration decoration"
+      >
 
-    <!-- BIRTHDAY PHOTO -->
-    <img class="hero-image"
-    src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=1200&q=85"
-    alt="Birthday celebration">
+      <p class="celebration">You are warmly invited to celebrate</p>
 
-    <h1>NAREK</h1>
+      <h1>NAREK</h1>
+      <p class="age">30 YEARS</p>
 
-    <div class="age">30 YEARS</div>
+      <div class="divider"></div>
 
-    <div class="gold-line"></div>
+      <p class="message">
+        Three decades of life, memories and beautiful moments.
+        Join us for an unforgettable evening as we celebrate
+        this special milestone together.
+      </p>
 
-    <p class="message">
-        A special milestone.<br>
-        An unforgettable celebration.<br>
-        Let's celebrate together.
-    </p>
+      <div class="divider"></div>
 
-    <div class="details">
-
-        <div>
-            <span class="detail-label">DATE</span>
-            <span class="detail-value">07 DECEMBER</span>
+      <section class="details">
+        <div class="detail">
+          <p class="detail-label">Date</p>
+          <p class="detail-value">07 December</p>
         </div>
 
-        <div class="separator"></div>
-
-        <div>
-            <span class="detail-label">TIME</span>
-            <span class="detail-value">15:00</span>
+        <div class="detail">
+          <p class="detail-label">Time</p>
+          <p class="detail-value">15:00</p>
         </div>
 
+        <div class="detail">
+          <p class="detail-label">Location</p>
+          <p class="detail-value">To be announced</p>
+        </div>
+      </section>
+
+      <div class="divider"></div>
+
+      <p class="closing">
+        WE LOOK FORWARD<br>
+        TO CELEBRATING WITH YOU
+      </p>
+
+      <p class="footer">A DAY TO REMEMBER · 2026</p>
+
     </div>
-
-    <div class="location">
-        <h3>LOCATION</h3>
-        <p>Address to be announced</p>
-    </div>
-
-    <!-- CELEBRATION PHOTO -->
-    <img class="second-image"
-    src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=1200&q=85"
-    alt="Elegant birthday dinner">
-
-    <div class="footer">
-        WE LOOK FORWARD TO SEEING YOU
-    </div>
-
-</div>
-
+  </main>
 </body>
 </html>
