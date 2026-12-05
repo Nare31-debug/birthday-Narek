@@ -1,273 +1,215 @@
+
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Narek | 30th Birthday</title>
-    
-    <!-- Importing Elegant Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Montserrat:wght@200;300;400&display=swap" rel="stylesheet">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Narek | 30th Birthday Invitation</title>
 
-    <style>
-        :root {
-            --bg-color: #F9F8F6; /* Very light warm grey */
-            --text-main: #1A1A1A; /* Deep charcoal */
-            --text-light: #8C8C8C; /* Soft grey for accents */
-            --accent: #B08D55; /* Muted Gold */
-        }
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
-        * { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #e9e5dd;
+    font-family: Arial, sans-serif;
+    padding: 30px 15px;
+}
 
-        body {
-            background-color: var(--bg-color);
-            color: var(--text-main);
-            font-family: 'Montserrat', sans-serif;
-            overflow-x: hidden;
-            -webkit-font-smoothing: antialiased;
-        }
+.invitation {
+    position: relative;
+    width: 100%;
+    max-width: 650px;
+    min-height: 820px;
+    padding: 65px 45px;
+    background: #fbfaf6;
+    text-align: center;
+    border: 1px solid #d6c6a5;
+    outline: 1px solid #d6c6a5;
+    outline-offset: -10px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.12);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
 
-        /* --- TYPOGRAPHY --- */
-        h1 {
-            font-family: 'Cormorant Garamond', serif;
-            font-size: clamp(4rem, 12vw, 8rem); /* Responsive huge text */
-            font-weight: 300;
-            line-height: 0.9;
-            text-transform: uppercase;
-            letter-spacing: -0.02em;
-            margin-bottom: 20px;
-        }
+.top-label {
+    font-size: 11px;
+    letter-spacing: 5px;
+    color: #a68c5e;
+    text-transform: uppercase;
+    margin-bottom: 45px;
+}
 
-        h2 {
-            font-family: 'Cormorant Garamond', serif;
-            font-size: 2rem;
-            font-style: italic;
-            font-weight: 400;
-            margin-bottom: 10px;
-        }
+.small-line {
+    width: 55px;
+    height: 1px;
+    background: #b89a65;
+    margin: 25px auto;
+}
 
-        .subtitle {
-            font-size: 0.75rem;
-            letter-spacing: 0.4em;
-            text-transform: uppercase;
-            color: var(--text-light);
-            margin-bottom: 60px;
-        }
+h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(55px, 12vw, 95px);
+    font-weight: 400;
+    letter-spacing: 5px;
+    color: #292720;
+}
 
-        /* --- LAYOUT & SECTIONS --- */
-        section {
-            min-height: 100vh;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-            padding: 40px;
-            position: relative;
-        }
+.age {
+    font-family: Georgia, serif;
+    font-size: 25px;
+    letter-spacing: 8px;
+    color: #aa8c59;
+    margin-top: 15px;
+}
 
-        .container {
-            max-width: 800px;
-            width: 100%;
-            text-align: center;
-        }
+.message {
+    font-family: Georgia, serif;
+    font-size: 20px;
+    line-height: 1.8;
+    color: #686258;
+    margin-top: 40px;
+}
 
-        /* --- ANIMATIONS --- */
-        .reveal {
-            opacity: 0;
-            transform: translateY(50px);
-            transition: all 1.2s cubic-bezier(0.16, 1, 0.3, 1);
-        }
+.details {
+    margin-top: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 35px;
+}
 
-        .reveal.active {
-            opacity: 1;
-            transform: translateY(0);
-        }
+.detail {
+    text-align: center;
+}
 
-        /* Staggered delays for children */
-        .delay-1 { transition-delay: 0.1s; }
-        .delay-2 { transition-delay: 0.3s; }
-        .delay-3 { transition-delay: 0.5s; }
+.detail span {
+    display: block;
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: #a68c5e;
+    margin-bottom: 12px;
+}
 
-        /* --- TIME SCROLL EFFECT --- */
-        .time-display {
-            font-family: 'Cormorant Garamond', serif;
-            font-size: clamp(2rem, 5vw, 4rem);
-            margin: 40px 0;
-            position: relative;
-            display: inline-block;
-        }
-        
-        .time-display::after {
-            content: '';
-            position: absolute;
-            bottom: -10px;
-            left: 50%;
-            transform: translateX(-50%);
-            width: 0%;
-            height: 1px;
-            background-color: var(--accent);
-            transition: width 1.5s ease-out;
-        }
+.detail strong {
+    font-family: Georgia, serif;
+    font-size: 22px;
+    font-weight: 400;
+    color: #333027;
+}
 
-        .reveal.active .time-display::after {
-            width: 60%;
-        }
+.vertical-line {
+    height: 55px;
+    width: 1px;
+    background: #c9b58e;
+}
 
-        /* --- LANGUAGE BLOCKS --- */
-        .lang-grid {
-            display: grid;
-            grid-template-columns: 1fr;
-            gap: 40px;
-            margin-top: 60px;
-            text-align: center;
-        }
+.location {
+    margin-top: 55px;
+}
 
-        @media (min-width: 768px) {
-            .lang-grid { grid-template-columns: 1fr 1fr; gap: 80px; }
-        }
+.location span {
+    display: block;
+    font-size: 10px;
+    letter-spacing: 4px;
+    color: #a68c5e;
+    margin-bottom: 15px;
+}
 
-        .lang-block h3 {
-            font-size: 0.7rem;
-            letter-spacing: 0.2em;
-            text-transform: uppercase;
-            color: var(--accent);
-            margin-bottom: 20px;
-        }
+.location p {
+    font-family: Georgia, serif;
+    font-size: 18px;
+    color: #555047;
+}
 
-        .lang-block p {
-            font-family: 'Cormorant Garamond', serif;
-            font-size: 1.3rem;
-            line-height: 1.6;
-            color: var(--text-main);
-        }
+.footer {
+    margin-top: 65px;
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: #a68c5e;
+    text-transform: uppercase;
+}
 
-        /* --- RSVP BUTTON --- */
-        .rsvp-container {
-            margin-top: 80px;
-        }
+@media(max-width: 480px) {
+    .invitation {
+        min-height: 700px;
+        padding: 50px 25px;
+    }
 
-        .btn {
-            display: inline-block;
-            padding: 18px 40px;
-            border: 1px solid var(--text-main);
-            color: var(--text-main);
-            text-decoration: none;
-            font-size: 0.8rem;
-            letter-spacing: 0.2em;
-            text-transform: uppercase;
-            transition: all 0.4s ease;
-            position: relative;
-            overflow: hidden;
-            z-index: 1;
-        }
+    .details {
+        gap: 20px;
+    }
 
-        .btn::before {
-            content: '';
-            position: absolute;
-            top: 0; left: 0;
-            width: 0%; height: 100%;
-            background-color: var(--text-main);
-            transition: width 0.4s ease;
-            z-index: -1;
-        }
+    .detail strong {
+        font-size: 18px;
+    }
 
-        .btn:hover { color: var(--bg-color); }
-        .btn:hover::before { width: 100%; }
+    .message {
+        font-size: 17px;
+    }
 
-        /* --- DECORATIVE ELEMENTS --- */
-        .line-decor {
-            width: 1px;
-            height: 100px;
-            background: linear-gradient(to bottom, transparent, var(--text-light), transparent);
-            margin: 0 auto 40px auto;
-            opacity: 0.3;
-        }
-
-    </style>
+    .top-label {
+        letter-spacing: 3px;
+    }
+}
+</style>
 </head>
+
 <body>
 
-    <!-- SECTION 1: HERO -->
-    <section>
-        <div class="container">
-            <h1 class="reveal delay-1">Narek</h1>
-            <p class="subtitle reveal delay-2">Thirty Years of Life</p>
-            <div class="line-decor reveal delay-3"></div>
+<div class="invitation">
+
+    <div class="top-label">You are cordially invited</div>
+
+    <div class="small-line"></div>
+
+    <h1>NAREK</h1>
+
+    <div class="age">30 YEARS</div>
+
+    <div class="small-line"></div>
+
+    <p class="message">
+        A special milestone.<br>
+        An unforgettable celebration.<br>
+        Let's celebrate together.
+    </p>
+
+    <div class="details">
+
+        <div class="detail">
+            <span>DATE</span>
+            <strong>07 DECEMBER</strong>
         </div>
-    </section>
 
-    <!-- SECTION 2: DETAILS & TIME -->
-    <section>
-        <div class="container">
-            <p class="subtitle reveal">Save the Date</p>
-            
-            <div class="time-display reveal">
-                December 07, 2026
-            </div>
-            
-            <h2 class="reveal delay-1">15:00 PM</h2>
-            
-            <p class="reveal delay-2" style="margin-top: 20px; font-style: italic;">
-                Guest House "Ufa"<br>
-                <span style="font-size: 0.8rem; font-family: 'Montserrat'; letter-spacing: 1px;">UFA, RUSSIA</span>
-            </p>
+        <div class="vertical-line"></div>
+
+        <div class="detail">
+            <span>TIME</span>
+            <strong>15:00</strong>
         </div>
-    </section>
 
-    <!-- SECTION 3: INVITATION TEXT -->
-    <section>
-        <div class="container">
-            <div class="lang-grid">
-                <!-- Russian -->
-                <div class="lang-block reveal delay-1">
-                    <h3>Русский</h3>
-                    <p>
-                        Приглашаем вас разделить с нами<br>
-                        особенный вечер,<br>
-                        посвященный тридцатилетию Нарекa.
-                    </p>
-                </div>
+    </div>
 
-                <!-- Armenian -->
-                <div class="lang-block reveal delay-2">
-                    <h3>Հայերեն</h3>
-                    <p>
-                        Սիրով հրավիրում ենք ձեզ կիսելու մեզ հետ<br>
-                        Նարեկի 30-ամյակին նվիրված<br>
-                        այս հատուկ երեկոն։
-                    </p>
-                </div>
-            </div>
+    <div class="location">
+        <span>LOCATION</span>
+        <p>Address to be announced</p>
+    </div>
 
-            <!-- RSVP -->
-            <div class="rsvp-container reveal delay-3">
-                <a href="mailto:narek@example.com" class="btn">RSVP / Հաստատում</a>
-            </div>
-        </div>
-    </section>
+    <div class="footer">
+        We look forward to seeing you
+    </div>
 
-    <script>
-        // Scroll Animation Logic
-        document.addEventListener('DOMContentLoaded', () => {
-            const reveals = document.querySelectorAll('.reveal');
+</div>
 
-            const revealOnScroll = () => {
-                const windowHeight = window.innerHeight;
-                const elementVisible = 150;
-
-                reveals.forEach((reveal) => {
-                    const elementTop = reveal.getBoundingClientRect().top;
-                    if (elementTop < windowHeight - elementVisible) {
-                        reveal.classList.add('active');
-                    }
-                });
-            };
-
-            window.addEventListener('scroll', revealOnScroll);
-            // Trigger once on load
-            revealOnScroll();
-        });
-    </script>
 </body>
 </html>
